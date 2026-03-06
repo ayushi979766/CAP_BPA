@@ -1,0 +1,14 @@
+GET http://localhost:4004/odata/v4/catalog/Employee
+
+###
+
+POST http://localhost:4004/odata/v4/catalog/Employee
+Content-Type: application/json
+
+ {
+      "Employee_ID": "mm0873",
+      "Employee_Name": "Ayushi Kushwaha",
+      "Contact": 12,
+      "Email": "ayushi@gmail.com",
+      "Address": "bhopal"
+}
