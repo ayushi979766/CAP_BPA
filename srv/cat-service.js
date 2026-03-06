@@ -190,7 +190,6 @@ module.exports = cds.service.impl(function () {
         )
 
         // Excel_Extraction automation
-        // Instance Completed.
 
         console.log ("Instance Completed Successfully");
 
